@@ -1,0 +1,40 @@
+Q001|Java|Which keyword creates a new object?|class|int|new|void|2|The new keyword allocates memory and calls the constructor.
+Q002|Java|Which loop always runs its body at least once?|for|while|do-while|foreach|2|A do-while checks its condition after running the body.
+Q003|Java|What is the index of the first element of an array?|1|0|-1|Depends on the array|1|Java arrays are zero-indexed.
+Q004|Java|Which keyword is used to inherit from a class?|implements|extends|inherits|super|1|A subclass uses extends to inherit from its parent class.
+Q005|Java|Which block always runs after try/catch?|finally|throw|static|default|0|The finally block runs whether or not an exception occurred.
+Q006|Java|What is the value of 7 / 2 in Java when both numbers are int?|3.5|3|4|2|1|Integer division discards the fractional part, so 7 / 2 gives 3.
+Q007|Java|Which operator compares two int values for equality?|=|==|!=|=>|1|A single = assigns a value, while == compares two values.
+Q008|Java|Which keyword declares a class that cannot be instantiated and may contain abstract methods?|final|static|abstract|void|2|An abstract class cannot be instantiated directly; subclasses complete its abstract methods.
+Q009|Java|What does the length field of an array give?|The number of elements the array can hold|The index of the last element|The number of non-null elements|The size in bytes|0|length is the array's capacity, not how many slots are used. That is why a separate counter variable is kept.
+Q010|Java|Which keyword immediately exits the nearest enclosing loop or switch?|continue|exit|break|stop|2|break ends the loop or switch and continues with the next statement after it.
+Q011|Data Science|What is data science mainly about?|Extracting knowledge and insights from data|Designing computer hardware|Writing operating systems|Building websites only|0|Data science uses data to find patterns, insights and support decisions.
+Q012|Data Science|Which of these is an example of structured data?|A table in a spreadsheet|A free-text email|A photograph|A voice recording|0|Structured data fits into rows and columns with a fixed format.
+Q013|Data Science|Which Python library is widely used for data tables called DataFrames?|NumPy|pandas|Tkinter|Flask|1|pandas provides the DataFrame for loading, cleaning and analysing tabular data.
+Q014|Data Science|What is a Jupyter Notebook mainly used for?|Compiling Java programs|Designing circuits|Mixing runnable code, text and charts in one document|Managing email|2|Notebooks combine code, results, charts and explanations, which suits data analysis.
+Q015|Data Science|Which step usually comes first in a data science workflow?|Deploying the model|Defining the problem and collecting data|Writing the final report|Tuning the model|1|You must first understand the question and gather data before analysing it.
+Q016|Data Science|What is data cleaning?|Encrypting data|Deleting all data|Copying data to another disk|Fixing or removing incorrect, missing or duplicate data|3|Cleaning improves data quality so the analysis is reliable.
+Q017|Data Science|Which chart best shows the relationship between two numeric variables?|Pie chart|Word cloud|Scatter plot|Bar chart of categories|2|A scatter plot places each pair of values as a point so patterns and trends are visible.
+Q018|Data Science|What is the mean of 2, 4, 6 and 8?|4|5|6|20|1|The sum is 20 and there are 4 values, so the mean is 20 / 4 = 5.
+Q019|Data Science|Which measure is the middle value of sorted data?|Mean|Mode|Median|Range|2|The median is the middle value once the data is sorted.
+Q020|Data Science|Which of these is an example of unstructured data?|A relational database table|A collection of social media posts|A CSV file of marks|A table of prices|1|Free text such as posts has no fixed row and column structure.
+Q021|Computing Mathematics|Using De Morgan's law, the negation of (p AND q) is equivalent to which statement?|NOT p AND NOT q|NOT p OR NOT q|p OR NOT q|p AND NOT q|1|De Morgan's law: NOT (p AND q) equals (NOT p) OR (NOT q).
+Q022|Computing Mathematics|When is the implication p implies q false?|p is true and q is false|p is false and q is true|Both p and q are false|Both p and q are true|0|An implication is false only when the hypothesis is true and the conclusion is false.
+Q023|Computing Mathematics|What is the contrapositive of: if p then q?|If q then p|If not p then not q|If not q then not p|p and not q|2|The contrapositive swaps and negates: if not q then not p. It is logically equivalent to the original.
+Q024|Computing Mathematics|Which quantifier means for every element?|Existential quantifier|Universal quantifier|Unique quantifier|Negation quantifier|1|The universal quantifier states that a property holds for all elements.
+Q025|Computing Mathematics|If A = {1, 2, 3} and B = {3, 4}, what is the union of A and B?|{3}|{1, 2, 3, 4}|{1, 2, 4}|{1, 2}|1|The union contains every element that is in A or in B, listed once.
+Q026|Computing Mathematics|If A = {1, 2, 3} and B = {3, 4}, what is the intersection of A and B?|{1, 2, 3, 4}|{4}|{3}|The empty set|2|The intersection contains only the elements that are in both sets, which is 3.
+Q027|Computing Mathematics|How many elements are in the power set of a set with 3 elements?|3|6|8|9|2|A set with n elements has 2 to the power n subsets, so 2 cubed is 8.
+Q028|Computing Mathematics|A proof that assumes the statement is false and reaches a contradiction is called what?|Direct proof|Proof by induction|Proof by example|Proof by contradiction|3|Proof by contradiction shows that assuming the opposite leads to an impossible result.
+Q029|Computing Mathematics|Which of these statements is a tautology?|p OR NOT p|p AND NOT p|p IMPLIES NOT p|NOT p|0|p OR NOT p is true for every truth value of p.
+Q030|Computing Mathematics|What is the truth value of p XOR q when both p and q are true?|True|False|Undefined|The same as p|1|Exclusive or is true only when exactly one input is true.
+Q031|Computer System Organisation|What is the binary number 1011 in decimal?|9|10|11|13|2|8 + 0 + 2 + 1 = 11.
+Q032|Computer System Organisation|What is decimal 25 in binary?|10101|11001|11010|10011|1|25 = 16 + 8 + 1, which is 11001 in binary.
+Q033|Computer System Organisation|What is the hexadecimal number 1A in decimal?|21|11|26|32|2|1 x 16 + 10 = 26, because A represents 10.
+Q034|Computer System Organisation|How many bits are in one byte?|4|16|32|8|3|One byte is made up of 8 bits.
+Q035|Computer System Organisation|What is the 2's complement representation of -3 using 4 bits?|1101|1011|1100|0011|0|3 is 0011. Invert the bits to get 1100, then add 1 to get 1101.
+Q036|Computer System Organisation|In Boolean algebra, what is A OR NOT A?|0|A|1|NOT A|2|Either A or its complement is always 1, so the result is always 1.
+Q037|Computer System Organisation|What is the output of a NAND gate when both inputs are 1?|1|0|Undefined|The same as the input|1|NAND is the inverse of AND. AND gives 1, so NAND gives 0.
+Q038|Computer System Organisation|Which gate outputs 1 only when its two inputs are different?|AND|XNOR|OR|XOR|3|XOR outputs 1 when exactly one of its inputs is 1.
+Q039|Computer System Organisation|A half adder produces which two outputs?|Sum and Carry|Difference and Borrow|Sum and Overflow|Carry and Borrow|0|A half adder adds two bits and gives a Sum bit and a Carry bit.
+Q040|Computer System Organisation|What does a 2-to-1 multiplexer do?|Adds two bits|Stores one bit|Selects one of two inputs using a select line|Splits one input into two outputs|2|A multiplexer uses the select line to choose which input is passed to the output.
